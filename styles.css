@@ -1,0 +1,109 @@
+body {
+       text-align: center;
+        font-family: "Black Ops One", cursive;
+        background: linear-gradient(black, plum);
+        color: white;
+}
+
+h2, h3, h4, p {
+    /* text-shadow: 0 0 1px black; */
+    margin: 0px;
+    text-shadow: 0px 0px 3px yellow;
+    font-weight: normal;
+
+}
+
+h1 {
+    font-size: 50px;
+    margin-top: 50px;
+    text-shadow: 0px 0px 5px yellow;
+}
+
+h3 {
+    font-weight: lighter;
+}
+
+.chopa-img {
+    width: 500px;
+    height: 300px;
+    background-image: url("images/chopa3.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.chopa-img:hover {
+    background-image: url("images/chopa4.png");
+}
+
+#bday-age {
+    /* background: #EFB0C9; */
+    padding: 5px 10px;
+    /* border-radius: 5px; */
+    margin: 5px 0 10px 0;
+}
+
+#bday-date {
+    margin: 0;
+    font-style: italic;
+    /* background: #EFB0C9; */
+    /* padding: 5px 10px; */
+    /* border-radius: 5px; */
+}
+
+#header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.gift-section {
+    margin-top: 50px;
+}
+
+.gift-title {
+    margin-bottom: 10px;
+}
+
+.gift-hint {
+    margin-top: 0;
+}
+
+#gift-img-dancing_cat {
+    height: 400px;
+}
+
+.space_ship-img {
+    margin: 20px auto;
+    max-width: 400px;
+    height: 400px;
+    background-image: url("images/space_ship.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.space_ship-img:hover {
+    background-image: url("images/dancing_cat.gif");
+}
+
+
+#footer {
+    font-style: italic;
+    width: 400px;
+    margin: 40px auto 20px;
+}
+
+a {
+    color: white;
+}
+
+/* 
+Add the footer paragraph according to the design. 
+Configure the anchor tag to open the link in a new tab.
+Forgotten how to do it? Google it! 
+
+Link: 
+https://scrimba.com/learn/htmlandcss
+
+Text:
+Want to create your own Birthday GIFt site? Take this HTML & CSS course.
+*/
